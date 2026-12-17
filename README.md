@@ -1,133 +1,156 @@
 # Weather Application
 
-## Project Description
-A weather application that allows users to search for a city and view its weather conditions.
+A responsive weather application developed using React, Material UI and the OpenWeatherMap API as part of the SapphireIQ Frontend Development Internship.
 
-## Technologies
-- HTML
-- CSS
-- JavaScript
-- React
-- Material UI
-- Open Weather Map API
+The application allows users to search for cities and view current weather information through a simple, responsive and user-friendly interface.
 
-## Day 1 Progress
-- Created the project folder.
-- Developed the basic HTML structure.
-- Created the city search form.
-- Displayed sample weather information.
-- Tested the webpage in the browser.
+## Features
 
-## Day 2 Progress
-- Learned CSS fundamentals and types of CSS.
-- Connected an external CSS file to HTML.
-- Implemented element, class, ID and universal selectors.
-- Learned colours, fonts and the CSS box model.
-- Designed the header and search form.
-- Styled the weather information section.
-- Designed the footer.
-- Tested the webpage in the browser.
-
-## Day 3 – React and Material UI Integration
-
-### Objective
-Configure React using Vite and integrate Material UI components into the Weather Application.
-
-### Implementation
-- Created a React application using Vite.
-- Installed Material UI and Emotion dependencies.
-- Installed Material UI icons.
-- Removed the default React interface.
-- Created the application heading using Typography.
-- Implemented Material UI buttons.
-- Integrated Delete and Send icons.
-- Created a reusable ButtonTest component.
-- Generated production build files.
-
-### Technologies Used
-- React.js
-- Vite
-- Material UI
-- Emotion
-- JavaScript
-- CSS
-
-## Day 4 – SearchBox Component and Input Validation
-
-### Objective
-To develop a city search component using React and Material UI with form handling and input validation.
-
-### Concepts Learned
-- React functional components
-- Material UI TextField and Button
-- React useState Hook
-- Controlled components
-- onChange event handling
-- onSubmit event handling
-- preventDefault() method
-- JavaScript trim() method
-- Input validation
-- Dynamic error messages
-
-### Features Implemented
-- City name input field
-- Search button
-- Dynamic state management
-- Form submission without page reload
-- Empty input validation
-- Whitespace validation
-- Minimum two-character validation
-- Error messages using Material UI helperText
-- Automatic clearing of error messages when typing
-
-### Files Created and Modified
-| File | Description |
-|---|---|
-| src/components/SearchBox.jsx | City search form and validation |
-| src/App.jsx | SearchBox component integration |
-
-### Technologies Used
-- React.js
-- JavaScript
-- Material UI
-- CSS
-- Vite
-
-### Learning Outcome
-Learned how to manage React state, handle user input, submit forms and implement input validation using Material UI components.
-
-### Current Status
-- SearchBox implementation: Covered
-- Input validation: Covered
-- Testing and production build: Awaiting verification
-- Weather API integration: Pending
-
-## Day 5 – OpenWeatherMap API Integration
-
-### Concepts Learned
-- REST API and JSON
-- Fetch API
-- Async and await
-- Environment variables
-- Error handling using try, catch and finally
-- Loading state and conditional rendering
-
-### Features Implemented
-- OpenWeatherMap API integration
+- Current weather information using OpenWeatherMap API
 - City-based weather search
-- Weather data extraction
-- Input validation
-- Invalid city error handling
-- API authentication error handling
-- Network error handling
-- Loading state management
+- Default weather information for Hyderabad
+- Real-time input validation
+- Current, minimum and maximum temperatures
+- Humidity and feels-like temperature
+- Weather description and wind speed
+- Country information
+- Dynamic weather images and icons
+- Temperature-based color indicators
+- Celsius and Fahrenheit conversion
+- Last updated timestamp
+- Loading indicators
+- API error handling
+- Responsive desktop and mobile layouts
 
-### Testing Results
-- Practical test cases: 8/8 passed
-- Lint warnings: 0
-- Lint errors: 0
-- Production build: Successful
-- Screenshots captured: 5
+## Technologies Used
 
-### Status
-Day 5 implementation and testing completed.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and layout |
+| JavaScript | Application logic |
+| React | Component-based frontend development |
+| Material UI | User interface components |
+| Vite | Development and production build |
+| OpenWeatherMap API | Weather data |
+| Git and GitHub | Version control |
+
+## Application Architecture
+
+The application follows a component-based architecture.
+
+- **App:** Main application entry component.
+- **WeatherApp:** Manages weather information and the last updated timestamp.
+- **SearchBox:** Handles city input, validation, API requests and error handling.
+- **InfoBox:** Displays weather information, dynamic images, icons and temperature conversion.
+- **ButtonTest:** Demonstrates Material UI buttons and icons.
+
+Weather data is managed through React state, passed to child components using props and updated through callback functions.
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rajavardhankaipa3/SapphireIQ-Weather-App.git
+```
+
+### 2. Navigate to the application directory
+
+```bash
+cd SapphireIQ-Weather-App/weather-app
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file inside the `weather-app` directory.
+
+```env
+VITE_WEATHER_API_KEY=your_openweathermap_api_key
+```
+
+Obtain an API key from https://openweathermap.org/api.
+
+The local environment file is excluded from Git version control. Vite frontend environment variables are accessible in the browser and should not be treated as private secrets.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+
+## Production Build
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## Code Quality
+
+Run the lint command:
+
+```bash
+npm run lint
+```
+
+## Testing
+
+The application has been tested for:
+
+- Valid and invalid city searches
+- Empty and single-character input validation
+- API error handling
+- Network connection failures
+- Dynamic weather conditions
+- Temperature conversion
+- Responsive layouts
+- Production build functionality
+
+## Deployment
+
+Deployment is planned using Vercel.
+
+## Learning Outcomes
+
+- React functional components and hooks
+- State management and props
+- Callback functions
+- REST API integration
+- Asynchronous JavaScript
+- Form handling and validation
+- Material UI components
+- Conditional rendering
+- Responsive web design
+- Environment variable configuration
+- Git and GitHub version control
+
+## Author
+
+**Kaipa Venkata Raja Vardhan Reddy**
+
+B.Tech – Computer Science and Engineering
+
+Frontend Development Intern – SapphireIQ
+
+GitHub: https://github.com/rajavardhankaipa3
+
+## Acknowledgements
+
+- SapphireIQ – Internship project guidance
+- OpenWeatherMap – Weather API
+- Material UI – UI components and icons
+- Unsplash – Weather images
