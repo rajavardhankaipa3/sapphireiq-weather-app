@@ -120,9 +120,15 @@ The application has been tested for:
 - Responsive layouts
 - Production build functionality
 
-## Deployment
+## Live Deployment
 
-Deployment is planned using Vercel.
+The Weather Application is deployed on Vercel.
+
+- **Live Application:** [Weather Application](https://sapphireiq-weather-app.vercel.app/)
+- **Hosting Platform:** Vercel
+- **Framework:** React + Vite
+- **Environment:** Production
+
 
 ## Learning Outcomes
 
@@ -154,3 +160,29 @@ GitHub: https://github.com/rajavardhankaipa3
 - OpenWeatherMap – Weather API
 - Material UI – UI components and icons
 - Unsplash – Weather images
+
+## Project Screenshots
+
+### 1. Live Dashboard
+![Live Dashboard](screenshots/01-live-dashboard.png)
+
+### 2. Successful City Search
+![City Search](screenshots/02-city-search.png)
+
+### 3. Fahrenheit Conversion
+![Fahrenheit Conversion](screenshots/03-fahrenheit-conversion.png)
+
+### 4. Input Validation
+![Input Validation](screenshots/04-input-validation.png)
+
+### 5. Invalid City Error Handling
+![Invalid City Error](screenshots/05-invalid-city-error.png)
+
+### 6. Snowy Weather
+![Snowy Weather](screenshots/06-snowy-weather.png)
+
+### 7. Mobile Responsive Layout
+![Mobile Responsive Layout](screenshots/07-mobile-responsive.png)
+
+### 8. Vercel Deployment
+![Vercel Deployment](screenshots/08-vercel-deployment.png)
