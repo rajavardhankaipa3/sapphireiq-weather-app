@@ -6,6 +6,7 @@ function SearchBox({updateWeather})
     const [city, setCity] = useState("Hyderabad");
     const [error, setError] = useState("");
     const [loading, setLoading] = useState(true);
+    const [empty, setEmpty] = useState(false);
     const validationMessage =
     city.trim() === ""
         ? "Please enter a city name"
@@ -59,6 +60,19 @@ function SearchBox({updateWeather})
                 return;
             }
             const data = await response.json();
+            if (
+                !data ||
+                !data.main ||
+                !Array.isArray(data.weather) ||
+                data.weather.length === 0 ||
+                !data.weather[0] ||
+                !data.wind ||
+                !data.sys
+            )
+            {
+                setEmpty(true);
+                return;
+            }
             const weatherInfo = {
                 city: data.name,
                 temp: data.main.temp,
@@ -125,6 +139,8 @@ function SearchBox({updateWeather})
         }
         setLoading(true);
         setError("");
+        setEmpty(false);   
+        updateWeather(null); 
         getWeather(city);
     }
 
@@ -202,6 +218,19 @@ function SearchBox({updateWeather})
                     </Typography>
                 </div>
             )}
+            {empty && !loading && (
+                <Alert
+                    severity="info"
+                    sx={{
+                        maxWidth: 400,
+                        mx: "auto",
+                        mt: 2,
+                        textAlign: "left"
+                    }}
+                >
+                    No weather results found. Please try another city.
+                </Alert>
+            )}
             {error && (
                 <Alert
                     severity="error"
@@ -212,7 +241,7 @@ function SearchBox({updateWeather})
                         textAlign: "left"
                     }}
                 >
-                    {error}
+                     No weather results found. Please try another city.
                 </Alert>
             )}
         </div>

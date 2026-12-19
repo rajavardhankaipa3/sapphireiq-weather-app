@@ -10,7 +10,14 @@ function WeatherApp()
     const updateInfo = useCallback((newInfo) =>
     {
         setWeatherInfo(newInfo);
-        setLastUpdated(new Date().toLocaleString("en-IN"));
+        if (newInfo)
+        {
+            setLastUpdated(new Date().toLocaleString("en-IN"));
+        }
+        else
+        {
+            setLastUpdated("");
+        }
     }, []);
 
     return(
