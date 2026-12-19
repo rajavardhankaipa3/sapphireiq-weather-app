@@ -72,7 +72,6 @@ function SearchBox({updateWeather})
                 country: data.sys.country,
             };
 
-            console.log(weatherInfo);
             updateWeather(weatherInfo);
         }
         catch (error)
